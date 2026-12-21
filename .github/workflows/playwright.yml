@@ -16,7 +16,7 @@ jobs:
     steps:
     - uses: actions/checkout@v4
     - name: Show trigger info
-      run:
+      run: echo "Triggered by ${{ github.event_name }} | base_url=${{ github.event.client_payload.base_url }}"
     - uses: actions/setup-node@v4
       with:
         node-version: lts/*
